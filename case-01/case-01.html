@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>case-01</title>
+
+    <style>
+
+        .main-div {
+            width: 50vw;
+            height: 50vh;
+            position: absolute;
+            border: 6px solid black;
+        }
+        #div1 {
+            background: #680d0d;
+        }
+        #div2 {
+            background: #807a00;
+            right: 0;
+        }
+        #div3 {
+            background: #48ff00;
+            bottom: 0;
+        }
+        #div4 {
+            background: #4e0968;
+            right: 0;
+            bottom: 0;
+        }
+
+        .main-div > div {
+            width: 200px;
+            height: 200px;
+            background: white;
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            right: 0;
+            left: 0;
+            margin: auto;
+            border-radius: 100%;
+        }
+
+        .main-div>div>div {
+            width: 100px;
+            height: 100px;
+            background: rgba(255, 0, 0, 0.94);
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            right: 0;
+            left: 0;
+            margin: auto;
+        }
+
+        #middle-div {
+            width: 200px;
+            height: 200px;
+            background: white;
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            right: 0;
+            left: 0;
+            margin: auto;
+        }
+
+        #middle-div>div {
+            width: 100px;
+            height: 100px;
+            background: red;
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            right: 0;
+            left: 0;
+            margin: auto;
+            border-radius: 100%;
+        }
+
+        .corner-div {
+            width: 200px;
+            height: 200px;
+            background: white;
+            position: absolute;
+        }
+
+        #corner-1 {
+            border-bottom-right-radius: 100%;
+        }
+
+        #corner-2 {
+            right: 0;
+            border-bottom-left-radius: 100%;
+        }
+
+        #corner-3 {
+            bottom: 0;
+            border-top-right-radius: 100%;
+        }
+
+        #corner-4 {
+            bottom: 0;
+            right: 0;
+            border-top-left-radius: 100%;
+        }
+
+        .half {
+            width: 200px;
+            height: 200px;
+            background:white;
+            border-radius: 100%;
+            position: absolute;
+        }
+
+        #half1 {
+            left: 0;
+            right: 0;
+            margin: auto;
+            top: -100px;
+        }
+
+        #half2 {
+            bottom: -100px;
+            left: 0;
+            right: 0;
+            margin: auto;
+        }
+
+    </style>
+</head>
+<body>
+<div id="div1" class="main-div">
+    <div>
+        <div></div>
+    </div>
+</div>
+<div id="div2" class="main-div">
+    <div>
+        <div></div>
+    </div>
+</div>
+<div id="div3" class="main-div">
+    <div>
+        <div></div>
+    </div>
+</div>
+<div id="div4" class="main-div">
+    <div>
+        <div></div>
+    </div>
+</div>
+
+<div id="middle-div">
+    <div></div>
+</div>
+
+<div id="corner-1" class="corner-div"></div>
+<div id="corner-2" class="corner-div"></div>
+<div id="corner-3" class="corner-div"></div>
+<div id="corner-4" class="corner-div"></div>
+
+<div id="half1" class="half"></div>
+<div id="half2" class="half"></div>
+
+
+
+</body>
+</html>
